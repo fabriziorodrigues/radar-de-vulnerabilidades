@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" role="img" aria-labelledby="title desc">
+<title id="title">Radar de Vulnerabilidades</title><desc id="desc">O Cara da Barba. Relatórios diários de priorização e correção.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a1017"/><stop offset="1" stop-color="#172932"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#7fc3c9" stroke-opacity=".10"/></pattern></defs>
+<rect width="1280" height="380" rx="18" fill="url(#bg)"/><rect width="1280" height="380" rx="18" fill="url(#grid)"/>
+<g fill="none" stroke="#60b6bf" opacity=".7"><circle cx="1040" cy="188" r="144"/><circle cx="1040" cy="188" r="109"/><circle cx="1040" cy="188" r="73"/><circle cx="1040" cy="188" r="37"/><path d="M892 188h296m-148-148v296" opacity=".6"/></g>
+<path d="M1040 188l95-106a143 143 0 0 1 45 87z" fill="#f48d55" opacity=".24"/><path d="M1040 188l100-100" stroke="#f9a26e" stroke-width="3"/><circle cx="1100" cy="128" r="7" fill="#ff9a62"/><circle cx="997" cy="239" r="5" fill="#8ce0e3"/>
+<g font-family="Arial, sans-serif"><text x="64" y="87" fill="#8ce0e3" font-size="20" font-weight="700" letter-spacing="5">O CARA DA BARBA</text>
+<text x="64" y="183" fill="#fff3e9" font-size="79" font-weight="800">Radar de</text><text x="64" y="262" fill="#fff3e9" font-size="79" font-weight="800">Vulnerabilidades</text>
+<rect x="68" y="303" width="70" height="5" fill="#ff9a62"/>
+<text x="159" y="315" fill="#bfdae0" font-size="25">O que corrigir e por onde começar.</text></g></svg>
