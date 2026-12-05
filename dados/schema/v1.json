@@ -1,0 +1,428 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Radar de Vulnerabilidades — edição diária, v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "edition_date",
+    "timezone",
+    "window",
+    "report_url",
+    "coverage",
+    "vulnerabilities"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "edition_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "timezone": {
+      "const": "America/Campo_Grande"
+    },
+    "window": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start_inclusive",
+        "end_exclusive"
+      ],
+      "properties": {
+        "start_inclusive": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "end_exclusive": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "report_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "nvd_published",
+        "nvd_modified",
+        "nvd_modified_only",
+        "cisa_kev_added",
+        "cisa_kev_date",
+        "notes_pt_br"
+      ],
+      "properties": {
+        "nvd_published": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "nvd_modified": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "nvd_modified_only": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cisa_kev_added": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cisa_kev_date": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "notes_pt_br": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "vulnerabilities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "cve",
+          "vendor",
+          "product",
+          "summary_pt_br",
+          "affected_scope_pt_br",
+          "affected_versions",
+          "fixed_versions",
+          "fix_status",
+          "cvss",
+          "epss",
+          "kev",
+          "signals",
+          "priority",
+          "remediation_pt_br",
+          "references"
+        ],
+        "properties": {
+          "cve": {
+            "type": "string",
+            "pattern": "^CVE-[0-9]{4}-[0-9]{4,}$"
+          },
+          "vendor": {
+            "type": "string",
+            "minLength": 1
+          },
+          "product": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary_pt_br": {
+            "type": "string",
+            "minLength": 1
+          },
+          "affected_scope_pt_br": {
+            "type": "string",
+            "minLength": 1
+          },
+          "affected_versions": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "fixed_versions": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "fix_status": {
+            "enum": [
+              "vendor_managed",
+              "update_available",
+              "mitigation_only",
+              "unknown"
+            ]
+          },
+          "cvss": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "score",
+              "version",
+              "severity",
+              "publisher"
+            ],
+            "properties": {
+              "score": {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 10
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "version": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "2.0",
+                      "3.0",
+                      "3.1",
+                      "4.0"
+                    ]
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "severity": {
+                "enum": [
+                  "critical",
+                  "high",
+                  "medium",
+                  "low",
+                  "none",
+                  "unknown"
+                ]
+              },
+              "publisher": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            }
+          },
+          "epss": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "probability",
+              "score_date"
+            ],
+            "properties": {
+              "probability": {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "score_date": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            }
+          },
+          "kev": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "listed",
+              "date_added",
+              "due_date_us_federal"
+            ],
+            "properties": {
+              "listed": {
+                "anyOf": [
+                  {
+                    "type": "boolean"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "date_added": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "due_date_us_federal": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            }
+          },
+          "signals": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "new_nvd",
+                "modified_nvd",
+                "new_kev",
+                "vendor_update"
+              ]
+            }
+          },
+          "priority": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "rank",
+              "level",
+              "condition_pt_br",
+              "rationale_pt_br"
+            ],
+            "properties": {
+              "rank": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "level": {
+                "enum": [
+                  "immediate",
+                  "high",
+                  "planned",
+                  "monitor"
+                ]
+              },
+              "condition_pt_br": {
+                "type": "string",
+                "minLength": 1
+              },
+              "rationale_pt_br": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "remediation_pt_br": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "references": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "kind",
+                "publisher",
+                "url"
+              ],
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "vendor_advisory",
+                    "vendor_guidance",
+                    "release_notes",
+                    "cve_record",
+                    "nvd",
+                    "cisa_kev"
+                  ]
+                },
+                "publisher": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            },
+            "minItems": 1
+          }
+        }
+      }
+    }
+  }
+}
