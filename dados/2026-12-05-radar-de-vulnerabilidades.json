@@ -17,7 +17,13 @@
       "O JSON contém a seleção editorial, não todos os registros da janela do NVD.",
       "A data do KEV é civil e não equivale à janela do NVD; foi usado o espelho oficial da CISA.",
       "EPSS disponível de 04/12. Probabilidade em escala de 0 a 1, não em percentual.",
-      "As notas PingIDM 8.1.2, 8.0.3 e 7.5.4 são versões de manutenção, não uma matriz universal de correção. O boletim orienta por linha. Campos de versão não normalizados ficam nulos."
+      "As notas PingIDM 8.1.2, 8.0.3 e 7.5.4 são versões de manutenção, não uma matriz universal de correção. O boletim orienta por linha. Campos de versão não normalizados ficam nulos.",
+      "CVE-2026-126099: publicação da CNA 2026-12-04T20:16:12.259Z (SI-159).",
+      "CVE-2026-132111: publicação da CNA 2026-12-04T20:17:40.093Z (SI-194).",
+      "CVE-2026-145167: publicação da CNA 2026-12-04T16:30:57.344Z (GHSA-f3vc-4w2g-4762).",
+      "Complemento editorial somente no JSON: duas CVEs dotCMS e uma domutils publicadas pelas respectivas CNAs durante a janela. As três CVEs originais, o Markdown e os vídeos foram preservados.",
+      "Para o complemento, a consulta individual ao NVD e ao FIRST EPSS não retornou dados verificáveis e o espelho KEV não pôde ser confirmado como conjunto completo para essas três CVEs. Usei a nota CNA, deixei EPSS e presença no KEV como nulos e não atribuí sinal new_nvd sem verificação.",
+      "O carimbo dateReleased da versão KEV 2026.12.04 é 2026-12-04T18:49:17.5459Z; é horário do catálogo, não de cada inclusão."
     ]
   },
   "vulnerabilities": [
@@ -206,6 +212,174 @@
           "kind": "cisa_kev",
           "publisher": "CISA",
           "url": "https://github.com/cisagov/kev-data/blob/main/known_exploited_vulnerabilities.json"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-126099",
+      "vendor": "dotCMS",
+      "product": "dotCMS",
+      "summary_pt_br": "Falha de isolamento nos modelos do CMS, com potencial de execução de código e comprometimento da instância.",
+      "affected_scope_pt_br": "Use a linha de manutenção correspondente ao seu ambiente. O CNA lista uma faixa padrão e uma faixa LTS.",
+      "affected_versions": [
+        "linha padrão anterior a 26.11.06-03",
+        "25.07.10 até antes de 25.07.10_lts_v28"
+      ],
+      "fixed_versions": [
+        "26.11.06-03",
+        "25.07.10_lts_v28"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 9.4,
+        "version": "4.0",
+        "severity": "critical",
+        "publisher": "dotCMS"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": null,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [],
+      "priority": {
+        "rank": 4,
+        "level": "high",
+        "condition_pt_br": "Se o CMS estiver em uma das versões afetadas.",
+        "rationale_pt_br": "A nota crítica é da CNA. Priorize instalações expostas ou usadas para publicar conteúdo."
+      },
+      "remediation_pt_br": [
+        "Identificar a linha instalada e confirmar a faixa no registro da CNA.",
+        "Atualizar para a versão corrigida da própria linha ou posterior suportada.",
+        "Revisar contas com acesso editorial e investigar atividade administrativa inesperada se houver indícios."
+      ],
+      "references": [
+        {
+          "kind": "cve_record",
+          "publisher": "CVE Program / dotCMS",
+          "url": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/126xxx/CVE-2026-126099.json"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "dotCMS",
+          "url": "https://dev.dotcms.com/docs/manage/access-and-security/security-and-privacy/known-security-issues?issueNumber=SI-159"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-132111",
+      "vendor": "dotCMS",
+      "product": "dotCMS",
+      "summary_pt_br": "Falha de autenticação em instalações que usam o fluxo legado de login com pré-autenticação LDAP.",
+      "affected_scope_pt_br": "A condição descrita pela CNA envolve o fluxo legado com pré-autenticação LDAP. Compare a configuração e a linha instalada.",
+      "affected_versions": [
+        "linha padrão anterior a 26.11.11-01",
+        "25.07.10 até antes de 25.07.10_lts_v29"
+      ],
+      "fixed_versions": [
+        "26.11.11-01",
+        "25.07.10_lts_v29"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 7.7,
+        "version": "4.0",
+        "severity": "high",
+        "publisher": "dotCMS"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": null,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [],
+      "priority": {
+        "rank": 5,
+        "level": "high",
+        "condition_pt_br": "Se usar a configuração de login descrita pela CNA e uma versão afetada.",
+        "rationale_pt_br": "Priorize pela função do login e pela exposição; CVE distinta da outra falha dotCMS, embora a correção possa ser planejada na mesma janela de manutenção."
+      },
+      "remediation_pt_br": [
+        "Confirmar o fluxo de autenticação no inventário e usar a matriz do fabricante.",
+        "Aplicar uma versão suportada que corrija as duas CVEs elegíveis para a mesma instalação.",
+        "Revisar registros de autenticação e sessão em busca de sinais anômalos."
+      ],
+      "references": [
+        {
+          "kind": "cve_record",
+          "publisher": "CVE Program / dotCMS",
+          "url": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/132xxx/CVE-2026-132111.json"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "dotCMS",
+          "url": "https://dev.dotcms.com/docs/manage/access-and-security/security-and-privacy/known-security-issues?issueNumber=SI-194"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-145167",
+      "vendor": "fb55",
+      "product": "domutils (npm)",
+      "summary_pt_br": "Falha de disponibilidade durante o processamento de documentos aninhados.",
+      "affected_scope_pt_br": "A CNA lista versões npm da 1.1.0 até antes da 4.1.0. Priorize serviços que processam documentos de terceiros.",
+      "affected_versions": [
+        ">=1.1.0 <4.1.0"
+      ],
+      "fixed_versions": [
+        "4.1.0"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 6.9,
+        "version": "4.0",
+        "severity": "medium",
+        "publisher": "VulnCheck"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": null,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [],
+      "priority": {
+        "rank": 6,
+        "level": "planned",
+        "condition_pt_br": "Se o produto incluir uma versão afetada, direta ou transitivamente.",
+        "rationale_pt_br": "A urgência aumenta se a aplicação aceitar documentos não confiáveis para processamento e exigir disponibilidade contínua."
+      },
+      "remediation_pt_br": [
+        "Conferir a dependência no inventário, no lockfile ou na SBOM.",
+        "Atualizar para 4.1.0 ou posterior compatível; se for transitiva, avaliar a atualização do pacote que a inclui.",
+        "Validar compatibilidade e aplicar limites de processamento conforme o perfil do serviço."
+      ],
+      "references": [
+        {
+          "kind": "cve_record",
+          "publisher": "CVE Program / VulnCheck",
+          "url": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/145xxx/CVE-2026-145167.json"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "domutils",
+          "url": "https://github.com/fb55/domutils/security/advisories/GHSA-f3vc-4w2g-4762"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "domutils",
+          "url": "https://github.com/fb55/domutils/releases/tag/v4.1.0"
         }
       ]
     }
