@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0.0",
+  "edition_date": "2026-12-05",
+  "timezone": "America/Campo_Grande",
+  "window": {
+    "start_inclusive": "2026-12-04T05:00:00-04:00",
+    "end_exclusive": "2026-12-05T05:00:00-04:00"
+  },
+  "report_url": "https://github.com/fabriziorodrigues/radar-de-vulnerabilidades/blob/main/vulnerabilidades/2026/2026-12-05-radar-de-vulnerabilidades.md",
+  "coverage": {
+    "nvd_published": 619,
+    "nvd_modified": 1761,
+    "nvd_modified_only": 1142,
+    "cisa_kev_added": 3,
+    "cisa_kev_date": "2026-12-04",
+    "notes_pt_br": [
+      "O JSON contém a seleção editorial, não todos os registros da janela do NVD.",
+      "A data do KEV é civil e não equivale à janela do NVD; foi usado o espelho oficial da CISA.",
+      "EPSS disponível de 04/12. Probabilidade em escala de 0 a 1, não em percentual.",
+      "As notas PingIDM 8.1.2, 8.0.3 e 7.5.4 são versões de manutenção, não uma matriz universal de correção. O boletim orienta por linha. Campos de versão não normalizados ficam nulos."
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-139934",
+      "vendor": "Microsoft",
+      "product": "Azure API Management Classic",
+      "summary_pt_br": "Falha de autorização com potencial de conceder privilégios administrativos. A Microsoft corrigiu a plataforma em 19/11; isso não invalida segredos já expostos.",
+      "affected_scope_pt_br": "Classic Developer, Basic, Standard e Premium, somente no escopo indicado no Azure Service Health. Planos v2 e Consumption fora do escopo.",
+      "affected_versions": null,
+      "fixed_versions": null,
+      "fix_status": "vendor_managed",
+      "cvss": {
+        "score": 9.8,
+        "version": "3.1",
+        "severity": "critical",
+        "publisher": "Microsoft"
+      },
+      "epss": {
+        "probability": 0.015,
+        "score_date": "2026-12-04"
+      },
+      "kev": {
+        "listed": true,
+        "date_added": "2026-12-04",
+        "due_date_us_federal": "2026-12-07"
+      },
+      "signals": [
+        "new_kev"
+      ],
+      "priority": {
+        "rank": 1,
+        "level": "immediate",
+        "condition_pt_br": "Se a instância atender aos critérios de exposição no Azure Service Health.",
+        "rationale_pt_br": "A correção na plataforma não substitui rotação de credenciais pertinentes nem a investigação em instâncias expostas."
+      },
+      "remediation_pt_br": [
+        "Abrir no Azure Service Health o aviso de 24/11 e confirmar a exposição.",
+        "Se exposta, seguir a orientação de rotação dos segredos pertinentes e investigar atividade inesperada nos sistemas dependentes.",
+        "Não repetir a rotação por este aviso se as credenciais já foram trocadas conforme a orientação do Service Health."
+      ],
+      "references": [
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Microsoft",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934"
+        },
+        {
+          "kind": "vendor_guidance",
+          "publisher": "Microsoft",
+          "url": "https://techcommunity.microsoft.com/blog/integrationsonazureblog/rotating-credentials-in-azure-api-management/4575478"
+        },
+        {
+          "kind": "cisa_kev",
+          "publisher": "CISA",
+          "url": "https://github.com/cisagov/kev-data/blob/main/known_exploited_vulnerabilities.json"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-80325",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "summary_pt_br": "Falha em controles de permissão com impacto na gestão de identidades.",
+      "affected_scope_pt_br": "Linhas e versões especificadas no registro desta CVE e no boletim SECADV202607.",
+      "affected_versions": null,
+      "fixed_versions": null,
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 9.9,
+        "version": "3.1",
+        "severity": "critical",
+        "publisher": "NVD"
+      },
+      "epss": {
+        "probability": 0.007,
+        "score_date": "2026-12-04"
+      },
+      "kev": {
+        "listed": true,
+        "date_added": "2026-12-04",
+        "due_date_us_federal": "2026-12-07"
+      },
+      "signals": [
+        "new_kev"
+      ],
+      "priority": {
+        "rank": 2,
+        "level": "immediate",
+        "condition_pt_br": "Se a versão e configuração em uso estiverem no escopo do boletim.",
+        "rationale_pt_br": "A CISA registra exploração conhecida; valide a exposição do seu ambiente."
+      },
+      "remediation_pt_br": [
+        "Conferir a versão no inventário e o procedimento SECADV202607.",
+        "Aplicar a atualização e os ajustes de configuração indicados pelo fabricante.",
+        "Preservar a auditoria e investigar alterações inesperadas de contas ou privilégios."
+      ],
+      "references": [
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Ping Identity",
+          "url": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607"
+        },
+        {
+          "kind": "cve_record",
+          "publisher": "CVE Program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-80325"
+        },
+        {
+          "kind": "nvd",
+          "publisher": "NIST",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "Ping Identity",
+          "url": "https://docs.pingidentity.com/pingidm/8.1/release-notes/whats-new.html"
+        },
+        {
+          "kind": "cisa_kev",
+          "publisher": "CISA",
+          "url": "https://github.com/cisagov/kev-data/blob/main/known_exploited_vulnerabilities.json"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-80326",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "summary_pt_br": "Falha em controles de permissão com impacto na gestão de identidades.",
+      "affected_scope_pt_br": "Inclui linhas antigas que não constam no registro da CVE-2026-80325; consulte os intervalos próprios desta CVE.",
+      "affected_versions": null,
+      "fixed_versions": null,
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 8.8,
+        "version": "3.1",
+        "severity": "high",
+        "publisher": "NVD"
+      },
+      "epss": {
+        "probability": 0.0061,
+        "score_date": "2026-12-04"
+      },
+      "kev": {
+        "listed": true,
+        "date_added": "2026-12-04",
+        "due_date_us_federal": "2026-12-07"
+      },
+      "signals": [
+        "new_kev"
+      ],
+      "priority": {
+        "rank": 3,
+        "level": "immediate",
+        "condition_pt_br": "Se a versão e configuração em uso estiverem no escopo do boletim.",
+        "rationale_pt_br": "A CISA registra exploração conhecida; valide a exposição do seu ambiente."
+      },
+      "remediation_pt_br": [
+        "Conferir a versão no inventário e o procedimento SECADV202607.",
+        "Aplicar a atualização e os ajustes de configuração indicados pelo fabricante.",
+        "Preservar a auditoria e investigar alterações inesperadas de contas ou privilégios."
+      ],
+      "references": [
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Ping Identity",
+          "url": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607"
+        },
+        {
+          "kind": "cve_record",
+          "publisher": "CVE Program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-80326"
+        },
+        {
+          "kind": "nvd",
+          "publisher": "NIST",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "Ping Identity",
+          "url": "https://docs.pingidentity.com/pingidm/8.1/release-notes/whats-new.html"
+        },
+        {
+          "kind": "cisa_kev",
+          "publisher": "CISA",
+          "url": "https://github.com/cisagov/kev-data/blob/main/known_exploited_vulnerabilities.json"
+        }
+      ]
+    }
+  ]
+}
