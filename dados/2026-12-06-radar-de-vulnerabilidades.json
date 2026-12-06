@@ -1,0 +1,2842 @@
+{
+  "schema_version": "1.0.0",
+  "edition_date": "2026-12-06",
+  "timezone": "America/Campo_Grande",
+  "window": {
+    "start_inclusive": "2026-12-05T05:00:00-04:00",
+    "end_exclusive": "2026-12-06T05:00:00-04:00"
+  },
+  "report_url": "https://github.com/fabriziorodrigues/radar-de-vulnerabilidades/blob/main/vulnerabilidades/2026/2026-12-06-radar-de-vulnerabilidades.md",
+  "coverage": {
+    "nvd_published": 555,
+    "nvd_modified": 1115,
+    "nvd_modified_only": 560,
+    "cisa_kev_added": 0,
+    "cisa_kev_date": "2026-12-04",
+    "notes_pt_br": [
+      "Recorte de 05/12 às 05h até 06/12 às 05h, horário de Campo Grande. NVD API 2.0: consultas de publicação e modificação, paginação conferida e registros rejeitados excluídos. Totais distintos: 555 publicados; 1.115 modificados, dos quais 560 não são novas publicações nesta janela.",
+      "KEV: endpoint CISA direto respondeu 403; espelho oficial, catálogo 2026.12.04, liberado 2026-12-04 às 18:49:17 UTC, 1.814 entradas. Nenhuma entrada nova aparece para a janela no catálogo disponível. Ausência no catálogo não comprova ausência de exploração.",
+      "FIRST EPSS: consulta histórica de 05/12 sem resultados; consulta à última série disponível não retornou valores para os itens desta seleção. Os campos ausentes ficam nulos, não zero.",
+      "GitHub Global Security Advisories reviewed: consultas separadas de publicados (0) e atualizados (2), uma página em cada; sem mudança defensiva confirmada para os dois itens revisados. Consultas específicas por mantenedor encontraram o lote Undici e dois alertas AVideo sem CVE e sem versão corrigida indicada, mantidos só no Markdown.",
+      "Fontes de confirmação: Dell DSA-2026-507, releases de pnpm, avisos do mantenedor ou registros CNA para cada produto; boletins dos plugins em WordPress.org, advisories do Undici e releases de SQLite.",
+      "Checagem complementar: dotCMS, GitHub Enterprise Server, FFmpeg, Fortinet, Palo Alto, ZDI, Rapid7, CrowdStrike e Check Point responderam, sem destaque time-bound confirmado para esta seleção. MSRC e Ping responderam, sem base suficiente para confirmar novo item. Canais diretos de Red Hat, Cisco/Talos, Google Threat Intelligence/Mandiant e Microsoft Threat Intelligence devolveram 403 neste acesso; isso é lacuna de cobertura, não confirmação de ausência.",
+      "Novo no NVD não significa novo no fornecedor. Os lotes Undici e Dell já têm orientações de correção; a novidade desta edição é a publicação dos registros no NVD dentro da janela. Não repetimos as seis CVEs da edição de 05/12."
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-145650",
+      "vendor": "pnpm",
+      "product": "pnpm",
+      "summary_pt_br": "Risco de gravação indevida de arquivos fora da área de dependências.",
+      "affected_scope_pt_br": "Equipes com agentes de build, estações ou imagens que usam pnpm 12 nas versões listadas.",
+      "affected_versions": [
+        ">= 12.0.0, < 12.10.0"
+      ],
+      "fixed_versions": [
+        "12.10.0"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 10,
+        "version": "4.0",
+        "severity": "critical",
+        "publisher": "VulnCheck (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 1,
+        "level": "high",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Alta severidade técnica; ajuste a fila à exposição e ao papel do ativo."
+      },
+      "remediation_pt_br": [
+        "Atualize pnpm no CI e nas imagens de build. Confira a versão realmente executada e teste o build após atualizar."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "pnpm",
+          "url": "https://github.com/pnpm/pnpm/releases/tag/v12.10.0"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-142640",
+      "vendor": "FirePlugins",
+      "product": "FireBox para WordPress",
+      "summary_pt_br": "Risco de comprometimento de conta administrativa em sites que usam o plugin.",
+      "affected_scope_pt_br": "Plugin FireBox; não é uma falha do núcleo do WordPress nem do WooCommerce.",
+      "affected_versions": [
+        "<= 3.1.17"
+      ],
+      "fixed_versions": [
+        "3.1.18"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 9.8,
+        "version": "3.1",
+        "severity": "critical",
+        "publisher": "Wordfence (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 2,
+        "level": "high",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Alta severidade técnica; ajuste a fila à exposição e ao papel do ativo."
+      },
+      "remediation_pt_br": [
+        "Atualize o plugin, valide a versão ativa e confira contas administrativas e alterações inesperadas."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "FirePlugins",
+          "url": "https://wordpress.org/plugins/firebox/#developers"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-142685",
+      "vendor": "Catch Themes",
+      "product": "Essential Widgets para WordPress",
+      "summary_pt_br": "Risco de comprometimento de conta administrativa em sites que usam o plugin.",
+      "affected_scope_pt_br": "Plugin Essential Widgets; confira se está ativo.",
+      "affected_versions": [
+        "<= 3.2.1"
+      ],
+      "fixed_versions": [
+        "3.2.2"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 9.8,
+        "version": "3.1",
+        "severity": "critical",
+        "publisher": "Wordfence (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 3,
+        "level": "high",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Alta severidade técnica; ajuste a fila à exposição e ao papel do ativo."
+      },
+      "remediation_pt_br": [
+        "Atualize o plugin e revise contas administrativas inesperadas."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142685"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "Catch Themes",
+          "url": "https://wordpress.org/plugins/essential-widgets/#developers"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-145672",
+      "vendor": "BerriAI",
+      "product": "LiteLLM Enterprise Proxy",
+      "summary_pt_br": "Possível leitura indevida de arquivos acessíveis ao serviço.",
+      "affected_scope_pt_br": "Instalações Enterprise Proxy no escopo do aviso; respeite a linha de release instalada.",
+      "affected_versions": [
+        "linha 1.103: abaixo de 1.103.10 conforme CNA; demais linhas: conferir aviso do mantenedor"
+      ],
+      "fixed_versions": [
+        "1.103.10",
+        "1.104.8",
+        "1.105.6",
+        "1.106.5"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 10,
+        "version": "4.0",
+        "severity": "critical",
+        "publisher": "VulnCheck (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 4,
+        "level": "high",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Alta severidade técnica; ajuste a fila à exposição e ao papel do ativo."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição, aplique correção da linha do proxy e revise registros se houver sinais de acesso indevido."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "BerriAI",
+          "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-w4c7-34wj-hqm8"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-145620",
+      "vendor": "Grokability",
+      "product": "Snipe-IT",
+      "summary_pt_br": "Risco à segurança das sessões no navegador dos usuários.",
+      "affected_scope_pt_br": "Instâncias Snipe-IT executando versões afetadas.",
+      "affected_versions": [
+        "< 8.8.0"
+      ],
+      "fixed_versions": [
+        "8.8.0"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 9.3,
+        "version": "4.0",
+        "severity": "critical",
+        "publisher": "VulnCheck (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 5,
+        "level": "high",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Alta severidade técnica; ajuste a fila à exposição e ao papel do ativo."
+      },
+      "remediation_pt_br": [
+        "Atualize a instância e valide o fluxo de inventário."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145620"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "Grokability",
+          "url": "https://github.com/grokability/snipe-it/releases/tag/v8.8.0"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-145627",
+      "vendor": "Grokability",
+      "product": "Snipe-IT",
+      "summary_pt_br": "Risco de conteúdo indevido na interface do inventário.",
+      "affected_scope_pt_br": "Instâncias Snipe-IT na faixa indicada.",
+      "affected_versions": [
+        ">= 8.7.0, < 8.8.0"
+      ],
+      "fixed_versions": [
+        "8.8.0"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 9.3,
+        "version": "4.0",
+        "severity": "critical",
+        "publisher": "VulnCheck (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 6,
+        "level": "high",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Alta severidade técnica; ajuste a fila à exposição e ao papel do ativo."
+      },
+      "remediation_pt_br": [
+        "Atualize a instância e valide o fluxo de inventário."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145627"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "Grokability",
+          "url": "https://github.com/grokability/snipe-it/releases/tag/v8.8.0"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-145653",
+      "vendor": "Obot Platform",
+      "product": "Obot",
+      "summary_pt_br": "Falha na proteção da associação de contas.",
+      "affected_scope_pt_br": "Implantações Obot na faixa indicada; priorize ambientes com integrações de identidade.",
+      "affected_versions": [
+        ">= 0.8.0, < 0.28.2"
+      ],
+      "fixed_versions": [
+        "0.28.2"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 9.3,
+        "version": "4.0",
+        "severity": "critical",
+        "publisher": "VulnCheck (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 7,
+        "level": "high",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Alta severidade técnica; ajuste a fila à exposição e ao papel do ativo."
+      },
+      "remediation_pt_br": [
+        "Atualize conforme a orientação do mantenedor e reveja vínculos de conta inesperados."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145653"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "Obot Platform",
+          "url": "https://github.com/obot-platform/obot/releases/tag/v0.28.2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-145654",
+      "vendor": "Obot Platform",
+      "product": "Obot",
+      "summary_pt_br": "Falha de autorização no serviço.",
+      "affected_scope_pt_br": "Implantações Obot na faixa indicada.",
+      "affected_versions": [
+        ">= 0.21.1, < 0.28.2"
+      ],
+      "fixed_versions": [
+        "0.28.2"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 9.3,
+        "version": "4.0",
+        "severity": "critical",
+        "publisher": "VulnCheck (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 8,
+        "level": "high",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Alta severidade técnica; ajuste a fila à exposição e ao papel do ativo."
+      },
+      "remediation_pt_br": [
+        "Atualize e revise permissões e eventos de conta."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "Obot Platform",
+          "url": "https://github.com/obot-platform/obot/releases/tag/v0.28.2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81216",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 8.6,
+        "version": "3.1",
+        "severity": "high",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 9,
+        "level": "high",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81216"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-145564",
+      "vendor": "ClassGraph",
+      "product": "ClassGraph e ClassGraph VFS",
+      "summary_pt_br": "Risco à disponibilidade de aplicações que usam o componente.",
+      "affected_scope_pt_br": "ClassGraph nas linhas 4.8, 5.0 ou 6.0; ClassGraph VFS nas linhas 5.0 e 6.0.",
+      "affected_versions": [
+        "ClassGraph < 4.8.201",
+        "ClassGraph ou VFS >= 5.0.0, < 5.0.3",
+        "ClassGraph ou VFS >= 6.0.0, < 6.0.3"
+      ],
+      "fixed_versions": [
+        "4.8.201",
+        "5.0.3",
+        "6.0.3"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 8.2,
+        "version": "4.0",
+        "severity": "high",
+        "publisher": "VulnCheck (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 10,
+        "level": "high",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Inventarie a dependência direta ou transitiva e atualize sua linha com testes."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145564"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "ClassGraph",
+          "url": "https://github.com/classgraph/classgraph/security/advisories/GHSA-vxq2-2gjm-4369"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81233",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 7.7,
+        "version": "3.1",
+        "severity": "high",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 11,
+        "level": "high",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81233"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-137980",
+      "vendor": "OpenJS Foundation",
+      "product": "Undici (npm)",
+      "summary_pt_br": "Vulnerabilidade na biblioteca HTTP Undici; o impacto depende do aviso e do uso do cliente.",
+      "affected_scope_pt_br": "Aplica-se às faixas do pacote listadas no aviso específico. Para Undici embutido no Node.js, confira o aviso do runtime.",
+      "affected_versions": [
+        ">= 7.0.0, < 7.30.4",
+        ">= 8.0.0, < 8.14.1"
+      ],
+      "fixed_versions": [
+        "7.30.4",
+        "8.14.1"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 7.5,
+        "version": "3.1",
+        "severity": "high",
+        "publisher": "OpenJS Foundation (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 12,
+        "level": "high",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Inventarie a versão do pacote e do runtime, aplique a correção da linha aplicável e rode testes de regressão."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137980"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "OpenJS Foundation",
+          "url": "https://github.com/nodejs/undici/releases"
+        },
+        {
+          "kind": "vendor_guidance",
+          "publisher": "OpenJS Foundation",
+          "url": "https://cna.openjsf.org/security-advisories.html"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-137987",
+      "vendor": "OpenJS Foundation",
+      "product": "Undici (npm)",
+      "summary_pt_br": "Vulnerabilidade na biblioteca HTTP Undici; o impacto depende do aviso e do uso do cliente.",
+      "affected_scope_pt_br": "Aplica-se às faixas do pacote listadas no aviso específico. Para Undici embutido no Node.js, confira o aviso do runtime.",
+      "affected_versions": [
+        ">= 8.0.0, < 8.14.1",
+        ">= 7.17.0, < 7.30.4"
+      ],
+      "fixed_versions": [
+        "8.14.1",
+        "7.30.4"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 7.5,
+        "version": "3.1",
+        "severity": "high",
+        "publisher": "OpenJS Foundation (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 13,
+        "level": "high",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Inventarie a versão do pacote e do runtime, aplique a correção da linha aplicável e rode testes de regressão."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137987"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "OpenJS Foundation",
+          "url": "https://github.com/nodejs/undici/releases"
+        },
+        {
+          "kind": "vendor_guidance",
+          "publisher": "OpenJS Foundation",
+          "url": "https://cna.openjsf.org/security-advisories.html"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-138000",
+      "vendor": "OpenJS Foundation",
+      "product": "Undici (npm)",
+      "summary_pt_br": "Vulnerabilidade na biblioteca HTTP Undici; o impacto depende do aviso e do uso do cliente.",
+      "affected_scope_pt_br": "Aplica-se às faixas do pacote listadas no aviso específico. Para Undici embutido no Node.js, confira o aviso do runtime.",
+      "affected_versions": [
+        ">= 8.12.0, < 8.14.1"
+      ],
+      "fixed_versions": [
+        "8.14.1"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 7.5,
+        "version": "3.1",
+        "severity": "high",
+        "publisher": "OpenJS Foundation (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 14,
+        "level": "high",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Inventarie a versão do pacote e do runtime, aplique a correção da linha aplicável e rode testes de regressão."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138000"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "OpenJS Foundation",
+          "url": "https://github.com/nodejs/undici/releases"
+        },
+        {
+          "kind": "vendor_guidance",
+          "publisher": "OpenJS Foundation",
+          "url": "https://cna.openjsf.org/security-advisories.html"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-139829",
+      "vendor": "OpenJS Foundation",
+      "product": "Undici (npm)",
+      "summary_pt_br": "Vulnerabilidade na biblioteca HTTP Undici; o impacto depende do aviso e do uso do cliente.",
+      "affected_scope_pt_br": "Aplica-se às faixas do pacote listadas no aviso específico. Para Undici embutido no Node.js, confira o aviso do runtime.",
+      "affected_versions": [
+        ">= 7.0.0, < 7.30.4",
+        ">= 8.0.0, < 8.14.1"
+      ],
+      "fixed_versions": [
+        "7.30.4",
+        "8.14.1"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 7.5,
+        "version": "3.1",
+        "severity": "high",
+        "publisher": "OpenJS Foundation (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 15,
+        "level": "high",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Inventarie a versão do pacote e do runtime, aplique a correção da linha aplicável e rode testes de regressão."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139829"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "OpenJS Foundation",
+          "url": "https://github.com/nodejs/undici/releases"
+        },
+        {
+          "kind": "vendor_guidance",
+          "publisher": "OpenJS Foundation",
+          "url": "https://cna.openjsf.org/security-advisories.html"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-141997",
+      "vendor": "OpenJS Foundation",
+      "product": "Undici (npm)",
+      "summary_pt_br": "Vulnerabilidade na biblioteca HTTP Undici; o impacto depende do aviso e do uso do cliente.",
+      "affected_scope_pt_br": "Aplica-se às faixas do pacote listadas no aviso específico. Para Undici embutido no Node.js, confira o aviso do runtime.",
+      "affected_versions": [
+        ">= 7.26.0, < 7.30.4",
+        ">= 6.26.0, < 6.29.2",
+        ">= 8.3.0, < 8.4.1"
+      ],
+      "fixed_versions": [
+        "7.30.4",
+        "6.29.2",
+        "8.4.1"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 7.5,
+        "version": "3.1",
+        "severity": "high",
+        "publisher": "OpenJS Foundation (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 16,
+        "level": "high",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Inventarie a versão do pacote e do runtime, aplique a correção da linha aplicável e rode testes de regressão."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141997"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "OpenJS Foundation",
+          "url": "https://github.com/nodejs/undici/releases"
+        },
+        {
+          "kind": "vendor_guidance",
+          "publisher": "OpenJS Foundation",
+          "url": "https://cna.openjsf.org/security-advisories.html"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81219",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 7.5,
+        "version": "3.1",
+        "severity": "high",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 17,
+        "level": "high",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81219"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-133890",
+      "vendor": "OpenJS Foundation",
+      "product": "Undici (npm)",
+      "summary_pt_br": "Vulnerabilidade na biblioteca HTTP Undici; o impacto depende do aviso e do uso do cliente.",
+      "affected_scope_pt_br": "Aplica-se às faixas do pacote listadas no aviso específico. Para Undici embutido no Node.js, confira o aviso do runtime.",
+      "affected_versions": [
+        ">= 8.12.2, < 8.14.1",
+        ">= 7.30.1, < 7.30.4"
+      ],
+      "fixed_versions": [
+        "8.14.1",
+        "7.30.4"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 7.4,
+        "version": "3.1",
+        "severity": "high",
+        "publisher": "OpenJS Foundation (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 18,
+        "level": "high",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Inventarie a versão do pacote e do runtime, aplique a correção da linha aplicável e rode testes de regressão."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133890"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "OpenJS Foundation",
+          "url": "https://github.com/nodejs/undici/releases"
+        },
+        {
+          "kind": "vendor_guidance",
+          "publisher": "OpenJS Foundation",
+          "url": "https://cna.openjsf.org/security-advisories.html"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-139849",
+      "vendor": "OpenJS Foundation",
+      "product": "Undici (npm)",
+      "summary_pt_br": "Vulnerabilidade na biblioteca HTTP Undici; o impacto depende do aviso e do uso do cliente.",
+      "affected_scope_pt_br": "Aplica-se às faixas do pacote listadas no aviso específico. Para Undici embutido no Node.js, confira o aviso do runtime.",
+      "affected_versions": [
+        ">= 6.14.0, < 6.29.2",
+        ">= 7.0.0, < 7.30.4",
+        ">= 8.0.0, < 8.14.1"
+      ],
+      "fixed_versions": [
+        "6.29.2",
+        "7.30.4",
+        "8.14.1"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 7.4,
+        "version": "3.1",
+        "severity": "high",
+        "publisher": "OpenJS Foundation (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 19,
+        "level": "high",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Inventarie a versão do pacote e do runtime, aplique a correção da linha aplicável e rode testes de regressão."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139849"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "OpenJS Foundation",
+          "url": "https://github.com/nodejs/undici/releases"
+        },
+        {
+          "kind": "vendor_guidance",
+          "publisher": "OpenJS Foundation",
+          "url": "https://cna.openjsf.org/security-advisories.html"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-141996",
+      "vendor": "OpenJS Foundation",
+      "product": "Undici (npm)",
+      "summary_pt_br": "Vulnerabilidade na biblioteca HTTP Undici; o impacto depende do aviso e do uso do cliente.",
+      "affected_scope_pt_br": "Aplica-se às faixas do pacote listadas no aviso específico. Para Undici embutido no Node.js, confira o aviso do runtime.",
+      "affected_versions": [
+        ">= 8.0.0, < 8.14.1",
+        ">= 7.0.0, < 7.30.4",
+        ">= 6.8.0, < 6.29.2"
+      ],
+      "fixed_versions": [
+        "8.14.1",
+        "7.30.4",
+        "6.29.2"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 7.4,
+        "version": "3.1",
+        "severity": "high",
+        "publisher": "OpenJS Foundation (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 20,
+        "level": "high",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Inventarie a versão do pacote e do runtime, aplique a correção da linha aplicável e rode testes de regressão."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141996"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "OpenJS Foundation",
+          "url": "https://github.com/nodejs/undici/releases"
+        },
+        {
+          "kind": "vendor_guidance",
+          "publisher": "OpenJS Foundation",
+          "url": "https://cna.openjsf.org/security-advisories.html"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81147",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 7.1,
+        "version": "3.1",
+        "severity": "high",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 21,
+        "level": "high",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81147"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-129981",
+      "vendor": "OpenJS Foundation",
+      "product": "Undici (npm)",
+      "summary_pt_br": "Vulnerabilidade na biblioteca HTTP Undici; o impacto depende do aviso e do uso do cliente.",
+      "affected_scope_pt_br": "Aplica-se às faixas do pacote listadas no aviso específico. Para Undici embutido no Node.js, confira o aviso do runtime.",
+      "affected_versions": [
+        ">= 7.17.0, < 7.30.4",
+        ">= 8.0.0, < 8.14.1"
+      ],
+      "fixed_versions": [
+        "7.30.4",
+        "8.14.1"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 6.5,
+        "version": "3.1",
+        "severity": "medium",
+        "publisher": "OpenJS Foundation (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 22,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Inventarie a versão do pacote e do runtime, aplique a correção da linha aplicável e rode testes de regressão."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129981"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "OpenJS Foundation",
+          "url": "https://github.com/nodejs/undici/releases"
+        },
+        {
+          "kind": "vendor_guidance",
+          "publisher": "OpenJS Foundation",
+          "url": "https://cna.openjsf.org/security-advisories.html"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81215",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 6.2,
+        "version": "3.1",
+        "severity": "medium",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 23,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81215"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81225",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 6.2,
+        "version": "3.1",
+        "severity": "medium",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 24,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81225"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81149",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 6.1,
+        "version": "3.1",
+        "severity": "medium",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 25,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81149"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81214",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 6.1,
+        "version": "3.1",
+        "severity": "medium",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 26,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81214"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-135194",
+      "vendor": "OpenJS Foundation",
+      "product": "Undici (npm)",
+      "summary_pt_br": "Vulnerabilidade na biblioteca HTTP Undici; o impacto depende do aviso e do uso do cliente.",
+      "affected_scope_pt_br": "Aplica-se às faixas do pacote listadas no aviso específico. Para Undici embutido no Node.js, confira o aviso do runtime.",
+      "affected_versions": [
+        ">= 7.29.1, < 7.30.4",
+        ">= 8.10.2, < 8.14.1"
+      ],
+      "fixed_versions": [
+        "7.30.4",
+        "8.14.1"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 5.9,
+        "version": "3.1",
+        "severity": "medium",
+        "publisher": "OpenJS Foundation (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 27,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Inventarie a versão do pacote e do runtime, aplique a correção da linha aplicável e rode testes de regressão."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135194"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "OpenJS Foundation",
+          "url": "https://github.com/nodejs/undici/releases"
+        },
+        {
+          "kind": "vendor_guidance",
+          "publisher": "OpenJS Foundation",
+          "url": "https://cna.openjsf.org/security-advisories.html"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-139839",
+      "vendor": "OpenJS Foundation",
+      "product": "Undici (npm)",
+      "summary_pt_br": "Vulnerabilidade na biblioteca HTTP Undici; o impacto depende do aviso e do uso do cliente.",
+      "affected_scope_pt_br": "Aplica-se às faixas do pacote listadas no aviso específico. Para Undici embutido no Node.js, confira o aviso do runtime.",
+      "affected_versions": [
+        ">= 8.0.0, < 8.14.1",
+        ">= 7.17.0, < 7.30.4"
+      ],
+      "fixed_versions": [
+        "8.14.1",
+        "7.30.4"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 5.9,
+        "version": "3.1",
+        "severity": "medium",
+        "publisher": "OpenJS Foundation (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 28,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Inventarie a versão do pacote e do runtime, aplique a correção da linha aplicável e rode testes de regressão."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139839"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "OpenJS Foundation",
+          "url": "https://github.com/nodejs/undici/releases"
+        },
+        {
+          "kind": "vendor_guidance",
+          "publisher": "OpenJS Foundation",
+          "url": "https://cna.openjsf.org/security-advisories.html"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81150",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 5.5,
+        "version": "3.1",
+        "severity": "medium",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 29,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81150"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81151",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 5.5,
+        "version": "3.1",
+        "severity": "medium",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 30,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81151"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81223",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 5.3,
+        "version": "3.1",
+        "severity": "medium",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 31,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81223"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-139823",
+      "vendor": "OpenJS Foundation",
+      "product": "Undici (npm)",
+      "summary_pt_br": "Vulnerabilidade na biblioteca HTTP Undici; o impacto depende do aviso e do uso do cliente.",
+      "affected_scope_pt_br": "Aplica-se às faixas do pacote listadas no aviso específico. Para Undici embutido no Node.js, confira o aviso do runtime.",
+      "affected_versions": [
+        ">= 7.0.0, < 7.30.4",
+        ">= 8.0.0, < 8.14.1"
+      ],
+      "fixed_versions": [
+        "7.30.4",
+        "8.14.1"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 4.8,
+        "version": "3.1",
+        "severity": "medium",
+        "publisher": "OpenJS Foundation (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 32,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Inventarie a versão do pacote e do runtime, aplique a correção da linha aplicável e rode testes de regressão."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139823"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "OpenJS Foundation",
+          "url": "https://github.com/nodejs/undici/releases"
+        },
+        {
+          "kind": "vendor_guidance",
+          "publisher": "OpenJS Foundation",
+          "url": "https://cna.openjsf.org/security-advisories.html"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81148",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 4.4,
+        "version": "3.1",
+        "severity": "medium",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 33,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81148"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81224",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 4.4,
+        "version": "3.1",
+        "severity": "medium",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 34,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81224"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81227",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 4.4,
+        "version": "3.1",
+        "severity": "medium",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 35,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81227"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81230",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 4.4,
+        "version": "3.1",
+        "severity": "medium",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 36,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81230"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81231",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 3.9,
+        "version": "3.1",
+        "severity": "low",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 37,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81231"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-132045",
+      "vendor": "OpenJS Foundation",
+      "product": "Undici (npm)",
+      "summary_pt_br": "Vulnerabilidade na biblioteca HTTP Undici; o impacto depende do aviso e do uso do cliente.",
+      "affected_scope_pt_br": "Aplica-se às faixas do pacote listadas no aviso específico. Para Undici embutido no Node.js, confira o aviso do runtime.",
+      "affected_versions": [
+        ">= 7.29.0, < 7.30.4",
+        ">= 8.9.0, < 8.14.1"
+      ],
+      "fixed_versions": [
+        "7.30.4",
+        "8.14.1"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 3.7,
+        "version": "3.1",
+        "severity": "low",
+        "publisher": "OpenJS Foundation (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 38,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Inventarie a versão do pacote e do runtime, aplique a correção da linha aplicável e rode testes de regressão."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132045"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "OpenJS Foundation",
+          "url": "https://github.com/nodejs/undici/releases"
+        },
+        {
+          "kind": "vendor_guidance",
+          "publisher": "OpenJS Foundation",
+          "url": "https://cna.openjsf.org/security-advisories.html"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-144348",
+      "vendor": "OpenJS Foundation",
+      "product": "Undici (npm)",
+      "summary_pt_br": "Vulnerabilidade na biblioteca HTTP Undici; o impacto depende do aviso e do uso do cliente.",
+      "affected_scope_pt_br": "Aplica-se às faixas do pacote listadas no aviso específico. Para Undici embutido no Node.js, confira o aviso do runtime.",
+      "affected_versions": [
+        ">= 5.16.0, < 6.29.2",
+        ">= 7.0.0, < 7.30.4",
+        ">= 8.0.0, < 8.14.1"
+      ],
+      "fixed_versions": [
+        "6.29.2",
+        "7.30.4",
+        "8.14.1"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 3.7,
+        "version": "3.1",
+        "severity": "low",
+        "publisher": "OpenJS Foundation (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 39,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Inventarie a versão do pacote e do runtime, aplique a correção da linha aplicável e rode testes de regressão."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144348"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "OpenJS Foundation",
+          "url": "https://github.com/nodejs/undici/releases"
+        },
+        {
+          "kind": "vendor_guidance",
+          "publisher": "OpenJS Foundation",
+          "url": "https://cna.openjsf.org/security-advisories.html"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81222",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 3.6,
+        "version": "3.1",
+        "severity": "low",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 40,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81222"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81221",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 3.3,
+        "version": "3.1",
+        "severity": "low",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 41,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81221"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81228",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 3.3,
+        "version": "3.1",
+        "severity": "low",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 42,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81228"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81229",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 3.3,
+        "version": "3.1",
+        "severity": "low",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 43,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81229"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81234",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 3.3,
+        "version": "3.1",
+        "severity": "low",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 44,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81234"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81232",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 3,
+        "version": "3.1",
+        "severity": "low",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 45,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81232"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81152",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 2.9,
+        "version": "3.1",
+        "severity": "low",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 46,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81152"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81217",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 2.5,
+        "version": "3.1",
+        "severity": "low",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 47,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81217"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81218",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 2.5,
+        "version": "3.1",
+        "severity": "low",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 48,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81218"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81226",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 2.5,
+        "version": "3.1",
+        "severity": "low",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 49,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81226"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-145577",
+      "vendor": "SQLite",
+      "product": "SQLite",
+      "summary_pt_br": "Falha de autorização no motor; confirme a relevância dos controles de autorização no seu uso.",
+      "affected_scope_pt_br": "SQLite anterior à versão indicada pela CNA; distribuições e produtos podem corrigir por backport.",
+      "affected_versions": [
+        "< 3.54.0"
+      ],
+      "fixed_versions": [
+        "3.54.0"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 2,
+        "version": "4.0",
+        "severity": "low",
+        "publisher": "VulnCheck (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 50,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Verifique o boletim da distribuição ou produto antes de atualizar o binário do sistema."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145577"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "SQLite",
+          "url": "https://sqlite.org/releaselog/3_54_0.html"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-81220",
+      "vendor": "Dell",
+      "product": "Secure Connect Gateway - Virtual Edition",
+      "summary_pt_br": "Vulnerabilidade contemplada pelo boletim conjunto DSA-2026-507.",
+      "affected_scope_pt_br": "Virtual Edition abaixo do build corrigido. Não extrapole para outros produtos ou edições.",
+      "affected_versions": [
+        "< 5.36.00.16"
+      ],
+      "fixed_versions": [
+        "5.36.00.16"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 1.9,
+        "version": "3.1",
+        "severity": "low",
+        "publisher": "Dell (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 51,
+        "level": "planned",
+        "condition_pt_br": "Aplica-se somente se o produto, a versão e o contexto do inventário estiverem no escopo.",
+        "rationale_pt_br": "Use a versão e o contexto de exposição para definir o prazo operacional."
+      },
+      "remediation_pt_br": [
+        "Confirme a edição e atualize em janela de manutenção. Valide a integração com o suporte e mantenha a administração restrita."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81220"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Dell",
+          "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
+        }
+      ]
+    }
+  ]
+}
