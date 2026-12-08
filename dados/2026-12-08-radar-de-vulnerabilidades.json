@@ -1,0 +1,940 @@
+{
+  "schema_version": "1.0.0",
+  "edition_date": "2026-12-08",
+  "timezone": "America/Campo_Grande",
+  "window": {
+    "start_inclusive": "2026-12-07T05:00:00-04:00",
+    "end_exclusive": "2026-12-08T05:00:00-04:00"
+  },
+  "report_url": "https://github.com/fabriziorodrigues/radar-de-vulnerabilidades/blob/main/vulnerabilidades/2026/2026-12-08-radar-de-vulnerabilidades.md",
+  "coverage": {
+    "nvd_published": 515,
+    "nvd_modified": 1681,
+    "nvd_modified_only": 1166,
+    "cisa_kev_added": 1,
+    "cisa_kev_date": "2026-12-07",
+    "notes_pt_br": [
+      "NVD API 2.0: 515 novas publicações; 1.681 modificações, das quais 1.166 são somente modificação. Recorte de 07/12 05h a 08/12 05h America/Campo_Grande, com fim exclusivo e rejeitadas excluídas. Pontuação NVD quando disponível, senão CNA.",
+      "CISA direto 403; espelho oficial cisagov/kev-data, catálogo 2026.12.07, liberado 07/12 às 17:52:49,0146 UTC, 1.815 entradas, uma inclusão em 07/12: CVE-2026-145693. Não confunda ausência no snapshot com ausência de exploração.",
+      "FIRST EPSS consultado para a seleção. Scores presentes em 07/12 somente para os dois CVEs ONLYOFFICE (0,706% e 0,911%). Ausentes ficam nulos, não zero.",
+      "GitHub Global Security Advisories reviewed: 18 publicados e 23 atualizados, um lote paginado para cada consulta; os números se sobrepõem. AVideo publicou sete advisories sem CVE na janela, que não entram no JSON v1; Undici sem aviso publicado/atualizado na janela nessa consulta de mantenedor.",
+      "Consultas complementares: MSRC, Ping Identity (sem confirmação do boletim restrito), dotCMS, GHES, Undici, AVideo, FFmpeg, Fortinet, Palo Alto, Apple, Broadcom, ZDI, Rapid7, CrowdStrike e Check Point; canais diretos Red Hat, Cisco/Talos, Mandiant, Microsoft Threat Intelligence e AWS responderam 403; Ivanti 404 nessa rota. Isso limita a cobertura. A seleção editorial não replica todos os itens NVD ou GHSA.",
+      "Estar novo no NVD não equivale a correção inédita. ONLYOFFICE 12.9.0 já estava disponível em novembro. Exchange foi divulgado em 06/12 e entrou no NVD e KEV nesta janela; o boletim recomenda mitigação, sem correção definitiva verificada no recorte."
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-145693",
+      "vendor": "Microsoft",
+      "product": "Exchange Server SE / OWA",
+      "summary_pt_br": "Falha no Outlook Web Access do Exchange Server. Microsoft confirmou exploração; o registro entrou no KEV.",
+      "affected_scope_pt_br": "Exchange Server Subscription Edition local, em qualquer nível de atualização; Exchange Online fora do escopo. Exchange 2016/2019 fora do suporte segundo a Microsoft.",
+      "affected_versions": [
+        "Exchange Server SE local, todos os níveis de atualização"
+      ],
+      "fixed_versions": null,
+      "fix_status": "mitigation_only",
+      "cvss": {
+        "score": 9.3,
+        "version": "3.1",
+        "severity": "critical",
+        "publisher": "Microsoft (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": true,
+        "date_added": "2026-12-07",
+        "due_date_us_federal": "2026-12-10"
+      },
+      "signals": [
+        "new_nvd",
+        "new_kev"
+      ],
+      "priority": {
+        "rank": 1,
+        "level": "immediate",
+        "condition_pt_br": "Se a organização mantém Exchange Server SE local.",
+        "rationale_pt_br": "Exploração confirmada; verificação da mitigação é prioritária em servidores locais."
+      },
+      "remediation_pt_br": [
+        "Confirme hoje a mitigação em cada servidor com Exchange Health Checker. A Microsoft recomenda o Exchange Emergency Mitigation Service em SE com build de junho de 2026 ou posterior; para os demais cenários, siga o roteiro do fabricante. Acompanhe a correção definitiva."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Microsoft",
+          "url": "https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2026-145693"
+        },
+        {
+          "kind": "vendor_guidance",
+          "publisher": "Microsoft Exchange Team",
+          "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588"
+        },
+        {
+          "kind": "cisa_kev",
+          "publisher": "CISA",
+          "url": "https://github.com/cisagov/kev-data/blob/main/known_exploited_vulnerabilities.json"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-125690",
+      "vendor": "TeamViewer",
+      "product": "Clientes Remote, Tensor e ONE",
+      "summary_pt_br": "Cadeia de falhas críticas nos clientes TeamViewer. O fornecedor não indicava exploração no momento do boletim.",
+      "affected_scope_pt_br": "Verifique o cliente, a plataforma e, quando aplicável, a linha legada na tabela TV-2026-1017.",
+      "affected_versions": [
+        "Consulte cada cliente, sistema e ramo afetados no boletim TV-2026-1017"
+      ],
+      "fixed_versions": [
+        "15.84.7 (clientes desktop listados)",
+        "Android/iOS e legados: builds específicos em TV-2026-1017"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 10,
+        "version": "3.1",
+        "severity": "critical",
+        "publisher": "TeamViewer (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 2,
+        "level": "high",
+        "condition_pt_br": "Se houver cliente do produto no inventário.",
+        "rationale_pt_br": "A prioridade prática depende de presença, exposição e versão no inventário."
+      },
+      "remediation_pt_br": [
+        "Atualize os clientes pelo canal oficial; não trate a proteção provisória no servidor como substituto. Valide o build realmente instalado em cada plataforma."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125690"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "TeamViewer",
+          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-120164",
+      "vendor": "SAP",
+      "product": "Kyma API Gateway",
+      "summary_pt_br": "Falha de autorização no gateway.",
+      "affected_scope_pt_br": "API Gateway nas versões abrangidas pelo aviso do projeto.",
+      "affected_versions": [
+        "<= 3.12.1"
+      ],
+      "fixed_versions": [
+        "3.12.2"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 10,
+        "version": "3.1",
+        "severity": "critical",
+        "publisher": "SAP (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 3,
+        "level": "high",
+        "condition_pt_br": "Se houver API Gateway Kyma na versão afetada.",
+        "rationale_pt_br": "A prioridade prática depende de presença, exposição e versão no inventário."
+      },
+      "remediation_pt_br": [
+        "Atualize o componente para 3.12.2 ou superior suportada e valide os controles de autorização."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120164"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "SAP",
+          "url": "https://github.com/kyma-project/api-gateway/security/advisories/GHSA-5gqh-vj87-4rjh"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-120171",
+      "vendor": "SAP",
+      "product": "Commerce Cloud (yForms)",
+      "summary_pt_br": "Configuração vulnerável em implantações abrangidas pela nota SAP.",
+      "affected_scope_pt_br": "Escopo COM_CLOUD 2211-JDK21 indicado pela CNA; confirme a exposição com o fornecedor.",
+      "affected_versions": [
+        "COM_CLOUD 2211-JDK21 conforme SAP Note 3847861"
+      ],
+      "fixed_versions": null,
+      "fix_status": "unknown",
+      "cvss": {
+        "score": 10,
+        "version": "3.1",
+        "severity": "critical",
+        "publisher": "SAP (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 4,
+        "level": "high",
+        "condition_pt_br": "Se a organização usa Commerce Cloud yForms nesse ramo.",
+        "rationale_pt_br": "A prioridade prática depende de presença, exposição e versão no inventário."
+      },
+      "remediation_pt_br": [
+        "Valide o escopo e o status de implantação no SAP for Me. Não inferir status de correção do serviço."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "SAP",
+          "url": "https://me.sap.com/notes/3847861"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-142118",
+      "vendor": "ONLYOFFICE",
+      "product": "Workspace",
+      "summary_pt_br": "Falha no controle de autenticação do Workspace.",
+      "affected_scope_pt_br": "Workspace 12.8.0 e anteriores.",
+      "affected_versions": [
+        "<= 12.8.0"
+      ],
+      "fixed_versions": [
+        "12.9.0"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 9.8,
+        "version": "3.1",
+        "severity": "critical",
+        "publisher": "Airbus (CNA)"
+      },
+      "epss": {
+        "probability": 0.00706,
+        "score_date": "2026-12-07"
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 5,
+        "level": "high",
+        "condition_pt_br": "Se a instância estiver na faixa afetada.",
+        "rationale_pt_br": "A prioridade prática depende de presença, exposição e versão no inventário."
+      },
+      "remediation_pt_br": [
+        "Atualize o Workspace para 12.9.0 ou posterior suportada; revise a configuração de autenticação conforme o fabricante."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142118"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "ONLYOFFICE",
+          "url": "https://www.onlyoffice.com/blog/2026/11/onlyoffice-workspace-12-9"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-142119",
+      "vendor": "ONLYOFFICE",
+      "product": "Workspace em Mono",
+      "summary_pt_br": "Falha na verificação de integridade na autenticação.",
+      "affected_scope_pt_br": "Workspace 12.8.0 e anteriores quando executado em Mono.",
+      "affected_versions": [
+        "<= 12.8.0 em Mono"
+      ],
+      "fixed_versions": [
+        "12.9.0"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 9.8,
+        "version": "3.1",
+        "severity": "critical",
+        "publisher": "Airbus (CNA)"
+      },
+      "epss": {
+        "probability": 0.00911,
+        "score_date": "2026-12-07"
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 6,
+        "level": "high",
+        "condition_pt_br": "Se usar Workspace em Mono na faixa afetada.",
+        "rationale_pt_br": "A prioridade prática depende de presença, exposição e versão no inventário."
+      },
+      "remediation_pt_br": [
+        "Confirme o runtime, aplique a atualização e teste login e integrações."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "ONLYOFFICE",
+          "url": "https://www.onlyoffice.com/blog/2026/11/onlyoffice-workspace-12-9"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-145737",
+      "vendor": "Solace",
+      "product": "PubSub+ Event Broker",
+      "summary_pt_br": "Falha crítica no broker, relevante para serviços de mensageria em versões afetadas.",
+      "affected_scope_pt_br": "Ramos e builds conforme aviso Solace.",
+      "affected_versions": [
+        "9.4.0.78 até antes de 10.8.1.638",
+        "10.9 até antes de 10.25.0.435",
+        "10.26 até antes de 10.26.0.9280",
+        "10.26.11 até antes de 10.26.11.15216"
+      ],
+      "fixed_versions": [
+        "10.8.1.638",
+        "10.25.0.435",
+        "10.26.0.9280",
+        "10.26.11.15216"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 9.9,
+        "version": "4.0",
+        "severity": "critical",
+        "publisher": "MITRE (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 7,
+        "level": "high",
+        "condition_pt_br": "Se o broker no inventário estiver em um ramo afetado.",
+        "rationale_pt_br": "A prioridade prática depende de presença, exposição e versão no inventário."
+      },
+      "remediation_pt_br": [
+        "Aplique o build correspondente ao seu ramo e teste a mensageria após atualizar."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145737"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Solace",
+          "url": "https://solace.com/support/cve-2026-145737-smf-xa-transaction-buffer-overflow/"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-124048",
+      "vendor": "Progress",
+      "product": "WhatsUp Gold",
+      "summary_pt_br": "Falha crítica no aplicativo de monitoramento.",
+      "affected_scope_pt_br": "WhatsUp Gold anterior a 26.1.0.",
+      "affected_versions": [
+        "< 26.1.0"
+      ],
+      "fixed_versions": [
+        "26.1.0"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 9.8,
+        "version": "3.1",
+        "severity": "critical",
+        "publisher": "Progress (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 8,
+        "level": "high",
+        "condition_pt_br": "Se o serviço executa versão afetada.",
+        "rationale_pt_br": "A prioridade prática depende de presença, exposição e versão no inventário."
+      },
+      "remediation_pt_br": [
+        "Aplique 26.1.0 ou posterior suportada em janela controlada; limite o acesso administrativo e confira a coleta."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124048"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Progress",
+          "url": "https://docs.progress.com/bundle/whatsupgold-release-notes-26-1/page/WhatsUp-Gold-2026.1-Release-Notes.html"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-104088",
+      "vendor": "OpenBao",
+      "product": "OpenBao",
+      "summary_pt_br": "Falha no controle de operações do serviço de segredos.",
+      "affected_scope_pt_br": "OpenBao antes de 2.6.2 conforme aviso do projeto.",
+      "affected_versions": [
+        "< 2.6.2"
+      ],
+      "fixed_versions": [
+        "2.6.2"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 9.2,
+        "version": "4.0",
+        "severity": "critical",
+        "publisher": "GitHub (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 9,
+        "level": "high",
+        "condition_pt_br": "Se usar um build afetado.",
+        "rationale_pt_br": "A prioridade prática depende de presença, exposição e versão no inventário."
+      },
+      "remediation_pt_br": [
+        "Atualize para versão corrigida suportada. Revise a auditoria de operações e permissões se a instância estiver exposta."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104088"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "OpenBao",
+          "url": "https://github.com/openbao/openbao/releases/tag/v2.6.2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-64854",
+      "vendor": "Versity",
+      "product": "Versity Gateway",
+      "summary_pt_br": "Falha crítica de autorização no gateway de armazenamento.",
+      "affected_scope_pt_br": "Versity Gateway antes de 1.7.0, no escopo de LDAP IAM descrito pelo mantenedor.",
+      "affected_versions": [
+        "< 1.7.0"
+      ],
+      "fixed_versions": [
+        "1.7.0"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 9.8,
+        "version": "3.1",
+        "severity": "critical",
+        "publisher": "GitHub (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 10,
+        "level": "high",
+        "condition_pt_br": "Se usar a versão e configuração do aviso.",
+        "rationale_pt_br": "A prioridade prática depende de presença, exposição e versão no inventário."
+      },
+      "remediation_pt_br": [
+        "Atualize a linha do gateway e valide as políticas de acesso ao armazenamento."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64854"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "Versity",
+          "url": "https://github.com/versity/versitygw/releases/tag/v1.7.0"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-97388",
+      "vendor": "Sylius",
+      "product": "PayPalPlugin",
+      "summary_pt_br": "Falha crítica no plugin de integração de pagamento.",
+      "affected_scope_pt_br": "Ramo 1.x antes de 1.7.9; ramo 2.x indicado antes de 2.0.11.",
+      "affected_versions": [
+        "< 1.7.9",
+        ">= 2.0.0, < 2.0.11"
+      ],
+      "fixed_versions": [
+        "1.7.9",
+        "2.0.11"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 10,
+        "version": "3.1",
+        "severity": "critical",
+        "publisher": "GitHub (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 11,
+        "level": "high",
+        "condition_pt_br": "Se a loja usa o plugin nas faixas indicadas.",
+        "rationale_pt_br": "A prioridade prática depende de presença, exposição e versão no inventário."
+      },
+      "remediation_pt_br": [
+        "Atualize a linha correspondente e confira o fluxo de pagamento em ambiente de teste."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97388"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "Sylius",
+          "url": "https://github.com/Sylius/PayPalPlugin/releases"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-96783",
+      "vendor": "dromara",
+      "product": "MaxKey",
+      "summary_pt_br": "Falha crítica de segurança no serviço de identidade.",
+      "affected_scope_pt_br": "Versões até 4.1.12 conforme CNA.",
+      "affected_versions": [
+        "<= 4.1.12"
+      ],
+      "fixed_versions": null,
+      "fix_status": "unknown",
+      "cvss": {
+        "score": 10,
+        "version": "4.0",
+        "severity": "critical",
+        "publisher": "GitHub (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 12,
+        "level": "high",
+        "condition_pt_br": "Se operar MaxKey na faixa afetada.",
+        "rationale_pt_br": "A prioridade prática depende de presença, exposição e versão no inventário."
+      },
+      "remediation_pt_br": [
+        "Confira o aviso do mantenedor e aplique atualização suportada com a correção confirmada. Revise as permissões."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96783"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "dromara",
+          "url": "https://github.com/dromara/MaxKey/security/advisories"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-96784",
+      "vendor": "dromara",
+      "product": "MaxKey",
+      "summary_pt_br": "Falha crítica de segurança no serviço de identidade.",
+      "affected_scope_pt_br": "MaxKey anterior a 4.2.0.",
+      "affected_versions": [
+        "< 4.2.0"
+      ],
+      "fixed_versions": [
+        "4.2.0"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 10,
+        "version": "4.0",
+        "severity": "critical",
+        "publisher": "GitHub (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 13,
+        "level": "high",
+        "condition_pt_br": "Se operar MaxKey na faixa afetada.",
+        "rationale_pt_br": "A prioridade prática depende de presença, exposição e versão no inventário."
+      },
+      "remediation_pt_br": [
+        "Atualize e valide o login e as políticas de identidade."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96784"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "dromara",
+          "url": "https://github.com/dromara/MaxKey/releases/tag/4.2.0"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-96781",
+      "vendor": "dromara",
+      "product": "MaxKey",
+      "summary_pt_br": "Falha crítica de segurança no serviço de identidade.",
+      "affected_scope_pt_br": "MaxKey anterior a 4.2.0.",
+      "affected_versions": [
+        "< 4.2.0"
+      ],
+      "fixed_versions": [
+        "4.2.0"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 9.4,
+        "version": "4.0",
+        "severity": "critical",
+        "publisher": "GitHub (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 14,
+        "level": "high",
+        "condition_pt_br": "Se operar MaxKey na faixa afetada.",
+        "rationale_pt_br": "A prioridade prática depende de presença, exposição e versão no inventário."
+      },
+      "remediation_pt_br": [
+        "Atualize e valide o login e as políticas de identidade."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96781"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "dromara",
+          "url": "https://github.com/dromara/MaxKey/releases/tag/4.2.0"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-120166",
+      "vendor": "SAP",
+      "product": "Cloud SDK JavaScript OpenAPI Generator",
+      "summary_pt_br": "Falha no componente de geração de código.",
+      "affected_scope_pt_br": "Gerador da biblioteca SAP na faixa indicada; confira o ambiente de compilação.",
+      "affected_versions": [
+        ">= 1.41.0, < 4.9.2"
+      ],
+      "fixed_versions": [
+        "4.9.2"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 9.6,
+        "version": "3.1",
+        "severity": "critical",
+        "publisher": "SAP (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 15,
+        "level": "high",
+        "condition_pt_br": "Se a cadeia de build usa o gerador afetado.",
+        "rationale_pt_br": "A prioridade prática depende de presença, exposição e versão no inventário."
+      },
+      "remediation_pt_br": [
+        "Atualize o gerador e teste novamente a geração em um ambiente isolado de produção."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120166"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "SAP",
+          "url": "https://github.com/SAP/cloud-sdk-js/releases"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-58922",
+      "vendor": "Google",
+      "product": "Android Automotive OS 17",
+      "summary_pt_br": "Falha de autenticação no escopo do boletim Android Automotive.",
+      "affected_scope_pt_br": "Android 17 no boletim AAOS, não generalizar para todos os telefones Android.",
+      "affected_versions": [
+        "Android 17 no escopo do boletim AAOS de dezembro"
+      ],
+      "fixed_versions": null,
+      "fix_status": "unknown",
+      "cvss": {
+        "score": 9.8,
+        "version": "3.1",
+        "severity": "critical",
+        "publisher": "Google (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 16,
+        "level": "high",
+        "condition_pt_br": "Se a frota usa versões abrangidas.",
+        "rationale_pt_br": "A prioridade prática depende de presença, exposição e versão no inventário."
+      },
+      "remediation_pt_br": [
+        "Consulte o fornecedor do veículo ou da plataforma sobre o patch aplicável e confirme o nível efetivamente instalado."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58922"
+        },
+        {
+          "kind": "vendor_advisory",
+          "publisher": "Google",
+          "url": "https://source.android.com/docs/security/bulletin/aaos/2026/2026-12-01"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-130001",
+      "vendor": "Mustache",
+      "product": "Mustache para Ruby",
+      "summary_pt_br": "Risco em aplicações que usam versões afetadas do motor de templates.",
+      "affected_scope_pt_br": "Pacote Mustache para Ruby anterior à versão 1.1.3.",
+      "affected_versions": [
+        "< 1.1.3"
+      ],
+      "fixed_versions": [
+        "1.1.3"
+      ],
+      "fix_status": "update_available",
+      "cvss": {
+        "score": 9.8,
+        "version": "3.1",
+        "severity": "critical",
+        "publisher": "GitHub (CNA)"
+      },
+      "epss": {
+        "probability": null,
+        "score_date": null
+      },
+      "kev": {
+        "listed": false,
+        "date_added": null,
+        "due_date_us_federal": null
+      },
+      "signals": [
+        "new_nvd"
+      ],
+      "priority": {
+        "rank": 17,
+        "level": "high",
+        "condition_pt_br": "Se o pacote ou uma dependência transitiva estiver na faixa afetada.",
+        "rationale_pt_br": "A prioridade prática depende de presença, exposição e versão no inventário."
+      },
+      "remediation_pt_br": [
+        "Atualize a dependência e cubra renderização de templates nos testes."
+      ],
+      "references": [
+        {
+          "kind": "nvd",
+          "publisher": "NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130001"
+        },
+        {
+          "kind": "release_notes",
+          "publisher": "Mustache",
+          "url": "https://github.com/mustache/mustache/releases"
+        }
+      ]
+    }
+  ]
+}
